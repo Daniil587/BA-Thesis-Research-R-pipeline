@@ -1,3 +1,5 @@
+# Monetary Policy Effectiveness in Hungary: Evidence from Local Projections
+
 Replication Package — "Monetary Policy Effectiveness in Hungary: Evidence from Local Projections", by Daniil Yarovoy, 2026, Project 3 
 
 This replication package contains all original data and code necessary to reproduce the empirical results, tables, and figures reported in the paper.
